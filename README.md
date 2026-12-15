@@ -4,6 +4,7 @@ Welcome to my Data Analytics portfolio!
 I am a B.Tech Computer Science and Engineering student (2027) passionate about Data Analytics, data visualization, and problem-solving.
 
 👨‍💻 About Me
+
 🎓 B.Tech in Computer Science and Engineering
 📍 India
 📈 Aspiring Data Analyst
