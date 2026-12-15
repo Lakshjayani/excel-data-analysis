@@ -1,20 +1,33 @@
-Excel Data Analysis Portfolio
-About Me
-I am a B.Tech Computer Science and Engineering student graduating in 2027, currently developing my skills in Data Analytics.
+📊 Excel Data Analysis Portfolio
+Welcome to my Data Analytics portfolio!
 
-About This Repository
-This repository contains my practical learning and projects using Microsoft Excel.
+I am a B.Tech Computer Science and Engineering student (2027) passionate about Data Analytics, data visualization, and problem-solving.
 
-Skills I Am Learning
-Data Cleaning
-Excel Formulas
-Pivot Tables
-Data Visualization
-Data Analysis
-Tools
+👨‍💻 About Me
+🎓 B.Tech in Computer Science and Engineering
+📍 India
+📈 Aspiring Data Analyst
+💡 Currently developing practical analytics skills
+🛠️ Skills & Technologies
 Microsoft Excel
-My Goal
-To become a professional Data Analyst by developing practical skills and building real-world projects.
+SQL
+Python
+Power BI
+Data Cleaning
+Data Visualization
+📚 What I Am Learning
+Excel Formulas and Functions
+Data Cleaning and Preparation
+Pivot Tables
+SQL Queries
+Interactive Power BI Dashboards
+🎯 My Career Goal
+To become a professional Data Analyst by building practical projects and developing strong analytical skills.
 
-Portfolio Progress
-Currently working on my first Excel Data Analysis project.
+📂 Projects
+My projects will be added here as I complete them.
+
+📫 Connect With Me
+LinkedIn: Add your LinkedIn profile URL
+GitHub: You are already here!
+⭐ Thank you for visiting my portfolio!
